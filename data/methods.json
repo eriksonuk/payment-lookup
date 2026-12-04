@@ -429,7 +429,7 @@
           "method": "Transgran",
           "type": "P2P",
           "provider": "Paystar",
-          "minD": 10,
+          "minD": 7,
           "maxD": 2200,
           "minW": 15,
           "maxW": 3000,
@@ -593,7 +593,7 @@
   "_meta": {
     "source": "Cashier Operations: PSP Deposits, Withdrawals & Limits (page 75333720)",
     "sourcePageId": "75333720",
-    "sourceVersion": 110,
-    "lastSynced": "2026-12-02"
+    "sourceVersion": 111,
+    "lastSynced": "2026-12-03"
   }
 }

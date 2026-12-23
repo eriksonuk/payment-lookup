@@ -131,6 +131,14 @@
           "fd": "conditional"
         },
         {
+          "method": "Ozon SBP",
+          "type": "Transfer via phone number CIS",
+          "provider": "Paystar",
+          "minD": 10,
+          "maxD": 600,
+          "fd": "yes"
+        },
+        {
           "method": "Ozon",
           "type": "Transfer via phone number CIS",
           "provider": "Paystar",
@@ -157,11 +165,18 @@
       ],
       "withdrawals": [
         {
-          "method": "Card Transfer",
+          "method": "Card Transfer Classic",
           "type": "Withdrawal via card number",
           "provider": "Paystar",
           "minW": 45,
           "maxW": 1000
+        },
+        {
+          "method": "Card Transfer Plus",
+          "type": "Withdrawal via card number",
+          "provider": "Paystar",
+          "minW": 135,
+          "maxW": 2400
         }
       ]
     },
@@ -593,7 +608,7 @@
   "_meta": {
     "source": "Cashier Operations: PSP Deposits, Withdrawals & Limits (page 75333720)",
     "sourcePageId": "75333720",
-    "sourceVersion": 113,
-    "lastSynced": "2026-12-22"
+    "sourceVersion": 115,
+    "lastSynced": "2026-12-23"
   }
 }

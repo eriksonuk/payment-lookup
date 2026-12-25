@@ -170,13 +170,6 @@
           "provider": "Paystar",
           "minW": 45,
           "maxW": 1000
-        },
-        {
-          "method": "Card Transfer Plus",
-          "type": "Withdrawal via card number",
-          "provider": "Paystar",
-          "minW": 135,
-          "maxW": 2400
         }
       ]
     },
@@ -608,7 +601,7 @@
   "_meta": {
     "source": "Cashier Operations: PSP Deposits, Withdrawals & Limits (page 75333720)",
     "sourcePageId": "75333720",
-    "sourceVersion": 115,
-    "lastSynced": "2026-12-23"
+    "sourceVersion": 116,
+    "lastSynced": "2026-12-25"
   }
 }
